@@ -1725,6 +1725,7 @@ play:   call run_game
         jne  quit
         jmp  main_menu
 
+; Restore the vectors before DOS can reclaim the memory containing these interrupt handlers.
 quit:   call unhook_keyboard            ; give DOS its vectors back
         call unhook_timer
         mov  ax, 0x0003                 ; clear screen, reset cursor
