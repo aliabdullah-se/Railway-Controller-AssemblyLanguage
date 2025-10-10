@@ -1720,6 +1720,7 @@ play:   call run_game
         ; The result screen returns an action code for replay, menu, or exit.
 .res:   call end_screen
         or   al, al
+        ; Replay skips show_menu, preserving the mode while run_game resets the round.
         jz   play                       ; replay, same mode
         cmp  al, 1
         jne  quit
