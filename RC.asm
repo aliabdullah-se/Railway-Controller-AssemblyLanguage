@@ -1713,6 +1713,8 @@ main_menu:
         jne  play
         jmp  quit
 play:   call run_game
+        ; Escape during play bypasses the result dialog and returns directly to mode
+        ; selection.
         cmp  byte [gstate], GS_ABORT    ; ESC during play -> menu
         jne  .res
         jmp  main_menu
