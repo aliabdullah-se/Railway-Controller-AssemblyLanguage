@@ -1642,6 +1642,8 @@ reset_game:
         mov  byte [speedat], SPEED_COOP
 .s:     mov  byte [spawn_delay], SPAWN_BASE
         mov  byte [spawn_cnt], SPAWN_BASE       ; first train at once
+        ; Reset both clocks together. A tick between stores would count time spent
+        ; initializing the round.
         cli
         mov  word [ticks], 0            ; timer restarts from zero
         mov  word [lasttick], 0
