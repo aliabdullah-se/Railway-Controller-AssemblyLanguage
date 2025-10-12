@@ -1655,6 +1655,8 @@ reset_game:
 
 ; ---- draw_dynamic : everything that changes ----
 draw_dynamic:
+        ; Restore rails first, highlight active routes, then paint trains over occupied
+        ; branches.
         call draw_track
         call draw_branches
         call draw_trains
