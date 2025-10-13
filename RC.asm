@@ -1641,6 +1641,7 @@ reset_game:
         mov  byte [winat], WIN_COOP
         mov  byte [speedat], SPEED_COOP
 .s:     mov  byte [spawn_delay], SPAWN_BASE
+        ; Start with the delay satisfied so the first update can offer a train immediately.
         mov  byte [spawn_cnt], SPAWN_BASE       ; first train at once
         ; Reset both clocks together. A tick between stores would count time spent
         ; initializing the round.
