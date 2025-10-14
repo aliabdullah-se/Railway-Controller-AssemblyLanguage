@@ -1621,6 +1621,8 @@ reset_game:
         ; for this clear even if the caller was drawing into video memory.
         push cs
         pop  es
+        ; The reset range covers switches, train slots and cell maps. The selected mode lives
+        ; outside it.
         mov  di, rt_start               ; zero trains, switches, occupancy
         mov  cx, RT_LEN
         xor  al, al
