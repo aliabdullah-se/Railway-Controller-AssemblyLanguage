@@ -1585,6 +1585,7 @@ end_screen:
         mov  dl, 22
         mov  dh, 15
         call puts
+        ; Discard controls from the last simulation tick so replay requires a fresh choice.
         call kb_flush
 .wait:  hlt
         call kb_get
