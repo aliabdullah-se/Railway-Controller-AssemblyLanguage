@@ -1544,6 +1544,8 @@ end_screen:
         pop  dx
         pop  si
         mov  ah, [pattr]
+        ; Retain the outcome background in the high nibble and replace only the title
+        ; foreground.
         and  ah, 0xF0
         or   ah, 0x0E                   ; yellow title on the box colour
         mov  dh, 8
