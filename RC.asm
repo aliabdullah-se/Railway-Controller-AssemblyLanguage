@@ -1507,6 +1507,7 @@ show_menu:
 .k3:    cmp  al, SC_ESC
         jne  .wait
         mov  word [sel_w], 2
+; Shortcut keys and Enter converge here. The third menu index doubles as the quit code.
 .pick:  mov  ax, [sel_w]
         mov  [gmode], al
         pop  si
