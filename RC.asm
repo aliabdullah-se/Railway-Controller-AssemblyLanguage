@@ -1484,6 +1484,7 @@ show_menu:
         jne  .dn
         cmp  word [sel_w], 0
         jne  .dec
+        ; Stage one past the last option so the shared decrement wraps Up from first to last.
         mov  word [sel_w], 3
 .dec:   dec  word [sel_w]
         jmp  short .redraw
