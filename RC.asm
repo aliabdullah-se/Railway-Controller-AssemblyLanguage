@@ -1476,6 +1476,8 @@ show_menu:
         call kb_flush
         mov  word [sel_w], 0
         call draw_menu_items
+; An interrupt may wake the menu without a key. Only a nonzero queue result changes the
+; selection.
 .wait:  hlt
         call kb_get
         or   al, al
