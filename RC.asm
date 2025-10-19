@@ -1389,6 +1389,7 @@ draw_menu_items:
         push di
         xor  di, di
 .l:     mov  ax, di
+        ; Doubling the menu index leaves a blank row between choices at rows 11, 13 and 15.
         shl  al, 1
         add  al, 11                     ; rows 11, 13, 15
         mov  dh, al
