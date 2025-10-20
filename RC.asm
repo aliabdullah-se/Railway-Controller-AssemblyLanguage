@@ -1324,6 +1324,8 @@ draw_hud:
         mov  dl, 30
 .p:     mov  al, '-'
         mov  ah, ATTR_DIM
+        ; BL counts from zero. The first mistake fills slot zero while the remaining slots
+        ; stay dim.
         cmp  bl, [mistakes]
         jae  .pp
         mov  al, 'X'
