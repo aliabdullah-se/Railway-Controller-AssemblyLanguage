@@ -1281,6 +1281,8 @@ get_time:
         ; Multiplication produces DX:AX. Keep the high half through the first division to
         ; handle long runs.
         mul  dx
+        ; At roughly 18.2 ticks per second, 91 ticks represent five seconds. Division drops
+        ; partial seconds.
         mov  cx, 91
         div  cx                         ; AX = total seconds
         xor  dx, dx
