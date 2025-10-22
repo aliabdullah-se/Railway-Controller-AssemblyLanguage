@@ -1252,6 +1252,8 @@ beep:
 ; ---- check_state : after each update ----
 check_state:
         push ax
+        ; The score can exceed the threshold for many ticks. This latch prevents repeated
+        ; interval reductions.
         cmp  byte [speeded], 0
         jne  .nos
         mov  al, [score]
