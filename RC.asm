@@ -1232,6 +1232,8 @@ beep:
         push si
         push di
         push bp
+        ; BIOS teletype output treats 07h as a bell, so the alert needs no position on the
+        ; track.
         mov  ax, 0x0E07
         xor  bx, bx
         int  0x10
