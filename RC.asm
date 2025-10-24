@@ -1169,6 +1169,7 @@ apply_speedup:
         mov  byte [speeded], 1
         xor  bx, bx
 .l:     mov  al, [t_int+bx]
+        ; Halving one yields zero. Clamp the interval to one movement opportunity per tick.
         shr  al, 1                      ; integer division by 2
         jnz  .ok
         mov  al, 1                      ; never below 1 tick
