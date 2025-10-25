@@ -1126,6 +1126,8 @@ move_trains:
         mov  al, [t_pos+bx]
         xor  ah, ah
         mov  si, ax
+        ; Release the origin for both ordinary moves and arrivals. Only ordinary moves mark a
+        ; new occupied cell.
         mov  byte [occ+si], 0           ; leave the old cell
         mov  al, [t_new+bx]
         mov  [t_pos+bx], al
