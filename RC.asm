@@ -1109,6 +1109,8 @@ move_trains:
         cmp  byte [claim+si], 0
         jne  .p1n                       ; somebody else claimed it
         mov  byte [claim+si], 1
+        ; Cache the chosen cell with the grant so the second pass can apply it without routing
+        ; again.
         mov  [t_new+bx], al
         mov  byte [t_mov+bx], 1
 .p1n:   inc  bl
