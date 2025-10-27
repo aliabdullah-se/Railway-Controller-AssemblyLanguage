@@ -1097,6 +1097,8 @@ move_trains:
         mov  al, [t_cnt+bx]
         cmp  al, [t_int+bx]
         jb   .p1n                       ; not its turn yet
+        ; Reset before checking clearance. A blocked train waits a full interval before trying
+        ; again.
         mov  byte [t_cnt+bx], 0
         mov  al, [t_pos+bx]
         call next_cell                  ; AL = wanted cell
