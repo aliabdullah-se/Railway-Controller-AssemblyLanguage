@@ -1086,6 +1086,8 @@ move_trains:
         ; ---- phase 1 ----
         mov  cx, MAXT
         mov  bl, [rot]                  ; rotating start = fair priority
+; Masking wraps the starting slot even when rot exceeds the train count. MAXT must be a power
+; of two.
 .p1:    and  bl, MAXT-1
         xor  bh, bh
         cmp  byte [t_act+bx], 0
