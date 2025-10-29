@@ -1077,6 +1077,8 @@ move_trains:
         push es
         push cs
         pop  es                         ; ES=DS for STOSB
+        ; Claims last one pass. Clear all possible byte indices without disturbing persistent
+        ; occupancy.
         mov  di, claim
         mov  cx, 256
         xor  al, al
