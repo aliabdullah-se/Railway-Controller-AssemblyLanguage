@@ -1050,6 +1050,8 @@ spawn_train:
         ; due for the next tick.
         mov  byte [spawn_cnt], 0
         call rand
+        ; The five-bit mask adds zero through 31 ticks to the minimum delay for the next
+        ; arrival.
         and  al, 31
         add  al, SPAWN_BASE
         mov  [spawn_delay], al
