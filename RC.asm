@@ -1044,6 +1044,7 @@ spawn_train:
         jz   .pick                      ; not reachable: pick again
         add  al, 'A'
         mov  [t_dest+di], al
+        ; Each train keeps its own interval so movement timing is independent of the entrance.
         mov  al, [interval]             ; current (maybe halved) interval
         mov  [t_int+di], al
         ; Only a successful placement resets the counter. A failed attempt keeps the request
