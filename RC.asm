@@ -1024,6 +1024,8 @@ spawn_train:
         jmp  short .out
 .got:   mov  byte [t_act+di], 1
         mov  [t_pos+di], dl
+        ; A reused slot starts without a pending move or elapsed ticks from its previous
+        ; occupant.
         mov  byte [t_mov+di], 0
         mov  byte [t_cnt+di], 0
         ; Slot zero is a valid train. Adding one reserves an occupancy byte of zero for empty
