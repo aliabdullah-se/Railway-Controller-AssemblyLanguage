@@ -1016,6 +1016,8 @@ spawn_train:
         cmp  byte [occ+si], 0
         jne  .out                       ; both busy: try again next tick
 .free:  xor  di, di                     ; look for a free train slot
+; A free entrance alone is insufficient. Reserve an inactive train slot before marking any
+; cell occupied.
 .f:     cmp  byte [t_act+di], 0
         je   .got
         inc  di
