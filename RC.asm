@@ -964,6 +964,8 @@ draw_static:
         mov  si, s_speed
         mov  dl, 54
         call puts
+        ; The separators stay fixed. The dynamic HUD writes digits into the slots on either
+        ; side.
         mov  al, '/'
         mov  ah, ATTR_HUD
         mov  dl, 9
