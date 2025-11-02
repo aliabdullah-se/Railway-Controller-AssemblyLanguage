@@ -914,6 +914,8 @@ draw_static:
         mov  dh, 9
         call puts
         mov  ah, ATTR_LABEL
+        ; Keep these key hints paired with kb_game. Co-op changes the bindings for switches
+        ; three and four.
         cmp  byte [gmode], 0
         jne  .co
         mov  si, s_ctrl_s1
