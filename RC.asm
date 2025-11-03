@@ -696,6 +696,8 @@ kb_game:
         cmp  al, SC_K
         je   .t
         jmp  .n
+; Each accepted press flips just the low bit. Both routing and the panel use this binary
+; choice.
 .t:     xor  byte [sw+bx], 1            ; toggle the selected switch
         call draw_dynamic               ; show it immediately
         jmp  .n
