@@ -828,6 +828,8 @@ draw_panel:
         xor  di, di
 .l:     mov  bl, [sw+di]
         xor  bh, bh
+        ; Select entry 2 * switch + state from the label pointers, then convert the word index
+        ; to bytes.
         mov  ax, di
         shl  ax, 1
         add  ax, bx                     ; 2*switch + state
