@@ -772,6 +772,7 @@ draw_track:
         push ax
         push bx
         push cx
+        ; Restore each cell's own color on the base pass to clear trains that have moved away.
         xor  bh, bh
         xor  al, al
         mov  cx, NCELLS
