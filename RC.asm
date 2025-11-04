@@ -679,6 +679,8 @@ kb_game:
         jb   .n
         cmp  al, SC_4
         ja   .n
+        ; Consecutive scan codes let subtraction convert the number keys into switch indices
+        ; zero through three.
         sub  al, SC_1
         xor  ah, ah
         mov  bx, ax
