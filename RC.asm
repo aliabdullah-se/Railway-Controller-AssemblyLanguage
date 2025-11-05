@@ -640,6 +640,8 @@ kb_get:
         mov  al, [kbuf+bx]
         inc  bx
         and  bx, 15
+        ; Publish the freed slot after copying its byte so an interrupt cannot overwrite
+        ; unread input.
         mov  [khead], bx
         pop  bx
         ret
