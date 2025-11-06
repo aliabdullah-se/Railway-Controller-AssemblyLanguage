@@ -621,6 +621,8 @@ kb_isr:
         mov  [cs:kbuf+bx], al
         inc  bx
         and  bx, 15
+        ; A full queue leaves ktail unchanged. The byte just written stays outside the
+        ; readable range.
         cmp  bx, [cs:khead]
         je   .eoi                       ; queue full: drop the key
         mov  [cs:ktail], bx
