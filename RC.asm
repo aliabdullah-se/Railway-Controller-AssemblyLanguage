@@ -606,6 +606,8 @@ kb_isr:
         push bx
         in   al, 0x60
         mov  bl, al
+        ; Use the same held-key slot for press and release while retaining the original event
+        ; bit in AL.
         and  bl, 0x7F
         xor  bh, bh                     ; BX = scan code without bit 7
         test al, 0x80
