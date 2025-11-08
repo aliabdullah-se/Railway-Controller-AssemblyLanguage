@@ -555,6 +555,8 @@ timer_isr:
         ; An interrupt can arrive with DS pointing elsewhere. CS still identifies the segment
         ; holding ticks and old8.
         inc  word [cs:ticks]
+        ; The far jump leaves the original interrupt frame for the previous handler to
+        ; consume.
         jmp  far [cs:old8]
 
 ; ===== keyboard.asm =====
