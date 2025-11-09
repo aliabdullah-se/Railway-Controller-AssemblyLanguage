@@ -525,6 +525,8 @@ hook_timer:
         mov  [old8], ax
         mov  ax, [es:8*4+2]
         mov  [old8+2], ax
+        ; INT 8 must see a complete vector. Keep the offset and segment writes together under
+        ; CLI.
         cli
         mov  word [es:8*4], timer_isr
         mov  [es:8*4+2], cs
