@@ -504,6 +504,7 @@ rand:
         ; division.
         add  ax, 13849
         mov  [seed], ax
+        ; Return the high byte only after saving the complete seed needed by the next call.
         mov  al, ah
         pop  dx
         ret
