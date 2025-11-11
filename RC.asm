@@ -487,6 +487,8 @@ seed_rand:
         ; the seed.
         mov  [seed], dx
         xor  [seed], cx
+        ; Forcing an odd seed makes tick samples differing only in bit zero start the same
+        ; sequence.
         or   word [seed], 1
         pop  dx
         pop  cx
