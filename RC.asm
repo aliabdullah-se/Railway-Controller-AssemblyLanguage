@@ -423,6 +423,7 @@ draw_frame:
         mov  dl, [fl]
         call putc
         mov  dl, [fl]           ; top and bottom edges
+; Start inside the left corner and stop before the right one to preserve both corner glyphs.
 .h:     inc  dl
         cmp  dl, [fr]
         jae  .hd
