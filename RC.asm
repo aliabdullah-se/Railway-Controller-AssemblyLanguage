@@ -403,6 +403,7 @@ draw_frame:
         push dx
         mov  [fl], dl
         mov  [ft], dh
+        ; Width and height include both corners. Convert each span to an inclusive endpoint.
         add  dl, cl
         dec  dl
         mov  [fr], dl
