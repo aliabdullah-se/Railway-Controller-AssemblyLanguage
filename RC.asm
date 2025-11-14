@@ -361,6 +361,7 @@ puts:
         push ax
         push dx
         push si
+; LODSB advances SI only with the direction flag clear. Startup establishes that convention.
 .next:  lodsb
         or   al, al
         jz   .done
