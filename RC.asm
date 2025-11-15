@@ -339,6 +339,8 @@ clear_screen:
 putc:
         push bx
         push di
+        ; Preserve the character and color together. The row multiplication uses both halves
+        ; of AX.
         push ax
         mov  al, 80
         mul  dh                 ; AX = row * 80
