@@ -1625,6 +1625,8 @@ draw_dynamic:
 
 ; ---- game_update : one timer tick of game logic ----
 game_update:
+        ; New arrivals enter the movement pass immediately. Check the outcome after every
+        ; train has had its turn.
         call spawn_train
         call move_trains
         call check_state
