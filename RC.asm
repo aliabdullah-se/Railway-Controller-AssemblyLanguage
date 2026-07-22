@@ -1325,6 +1325,8 @@ draw_hud:
         jb   .showb
         mov  byte [banner_on], 0
 .nb:    mov  ah, ATTR_LABEL
+        ; The blank string overwrites the old text because the HUD is redrawn directly into
+        ; the existing video buffer.
         mov  si, s_clear_banner
 .showb: mov  dl, 5
         mov  dh, 20
