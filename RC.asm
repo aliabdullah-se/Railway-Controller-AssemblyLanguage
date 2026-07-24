@@ -1299,6 +1299,8 @@ draw_hud:
         cmp  bx, MAXMIST
         jb   .p
         ; elapsed time MM:SS
+        ; get_time returns seconds in DX, which the print routine also uses for screen
+        ; coordinates. Save the value first.
         call get_time
         push dx
         mov  dh, 1
