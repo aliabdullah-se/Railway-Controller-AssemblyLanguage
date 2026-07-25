@@ -1245,6 +1245,8 @@ get_time:
         push cx
         mov  ax, [ticks]
         mov  dx, 5
+        ; Multiplication produces DX:AX. Keep the high half through the first division to
+        ; handle long runs.
         mul  dx
         mov  cx, 91
         div  cx                         ; AX = total seconds
