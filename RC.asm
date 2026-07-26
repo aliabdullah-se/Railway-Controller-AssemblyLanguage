@@ -1174,6 +1174,8 @@ draw_trains:
         mov  dl, [si]
         mov  dh, [si+1]
         mov  al, [t_dest+bx]
+        ; BX is the train slot outside this lookup. Save it while converting the destination
+        ; letter to a color index.
         push bx
         mov  bl, al
         sub  bl, 'A'
