@@ -1101,6 +1101,8 @@ move_trains:
         mov  al, [t_new+bx]
         mov  [t_pos+bx], al
         call get_cell
+        ; Track and switch types occupy small numeric codes. Station records carry their ASCII
+        ; destination in the same byte.
         mov  dl, [si+3]                 ; type of the new cell
         cmp  dl, 'A'
         jb   .occupy                    ; ordinary cell or switch
