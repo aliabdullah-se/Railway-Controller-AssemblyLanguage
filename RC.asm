@@ -1063,6 +1063,8 @@ move_trains:
         xor  bh, bh
         cmp  byte [t_act+bx], 0
         je   .p1n
+        ; Clear the previous grant before checking the movement timer so a waiting train
+        ; cannot reuse an old target.
         mov  byte [t_mov+bx], 0
         inc  byte [t_cnt+bx]
         mov  al, [t_cnt+bx]
