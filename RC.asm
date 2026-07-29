@@ -1021,6 +1021,8 @@ spawn_train:
         mov  [t_dest+di], al
         mov  al, [interval]             ; current (maybe halved) interval
         mov  [t_int+di], al
+        ; Only a successful placement resets the counter. A failed attempt keeps the request
+        ; due for the next tick.
         mov  byte [spawn_cnt], 0
         call rand
         and  al, 31
