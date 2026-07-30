@@ -1015,6 +1015,8 @@ spawn_train:
         mov  cl, al
         mov  bl, 1
         shl  bl, cl                     ; bit for letter 0..3
+        ; Test the candidate while it is still a bit index. The ASCII conversion belongs after
+        ; the reachability check.
         test bl, dh
         jz   .pick                      ; not reachable: pick again
         add  al, 'A'
