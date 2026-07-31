@@ -1005,6 +1005,8 @@ spawn_train:
         mov  [t_pos+di], dl
         mov  byte [t_mov+di], 0
         mov  byte [t_cnt+di], 0
+        ; Slot zero is a valid train. Adding one reserves an occupancy byte of zero for empty
+        ; track.
         mov  ax, di
         inc  al
         mov  [occ+si], al               ; mark the entrance cell occupied
