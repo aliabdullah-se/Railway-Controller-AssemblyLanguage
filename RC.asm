@@ -778,6 +778,8 @@ draw_branches:
         call get_cell
         mov  dl, [si+4]                 ; next0
         mov  dh, [si+5]                 ; next1
+        ; Keep the selected successor in DL so both switch positions share the same two
+        ; drawing calls.
         cmp  byte [sw+di], 0
         je   .a
         xchg dl, dh                     ; state 1: next1 is selected
