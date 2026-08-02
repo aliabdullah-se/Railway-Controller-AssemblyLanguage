@@ -696,6 +696,7 @@ kb_game:
 get_cell:
         xor  ah, ah
         mov  si, ax
+        ; Three doublings turn the zero-extended cell index into a byte offset within celltab.
         shl  si, 1
         shl  si, 1
         shl  si, 1
