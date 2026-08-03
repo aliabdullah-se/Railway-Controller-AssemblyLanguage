@@ -635,6 +635,8 @@ kb_get:
 kb_flush:
         push ax
         cli
+        ; Making the read index catch the writer discards pending events without clearing the
+        ; bytes or resetting held keys.
         mov  ax, [ktail]
         mov  [khead], ax
         sti
