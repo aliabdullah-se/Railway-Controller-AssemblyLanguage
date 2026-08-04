@@ -538,6 +538,8 @@ unhook_timer:
 ;      (the BIOS handler keeps the DOS clock correct and sends the EOI)
 ; This handler counts ticks and then chains to the original BIOS routine.
 timer_isr:
+        ; An interrupt can arrive with DS pointing elsewhere. CS still identifies the segment
+        ; holding ticks and old8.
         inc  word [cs:ticks]
         jmp  far [cs:old8]
 
