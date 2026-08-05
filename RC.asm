@@ -488,6 +488,8 @@ rand:
         mov  ax, [seed]
         mov  dx, 25173
         mul  dx
+        ; Keeping AX after MUL makes the recurrence wrap modulo 65536 without a separate
+        ; division.
         add  ax, 13849
         mov  [seed], ax
         mov  al, ah
