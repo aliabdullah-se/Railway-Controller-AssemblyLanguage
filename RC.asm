@@ -473,6 +473,8 @@ seed_rand:
         push dx
         mov  ah, 0
         int  0x1A               ; CX:DX = ticks since midnight
+        ; Mix both halves of the tick count so a wrap of the low word alone does not repeat
+        ; the seed.
         mov  [seed], dx
         xor  [seed], cx
         or   word [seed], 1
