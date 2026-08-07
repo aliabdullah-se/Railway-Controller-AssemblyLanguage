@@ -371,6 +371,8 @@ fill_rect:
         push cx
         push dx
         mov  bl, dl
+; CH holds the row count. Save it before clearing the high byte so LOOP sees only the width in
+; CL.
 .row:   push cx
         xor  ch, ch
         mov  dl, bl
