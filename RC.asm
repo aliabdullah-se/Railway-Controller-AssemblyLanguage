@@ -339,6 +339,8 @@ putc:
         xor  bh, bh
         mov  bl, dl
         add  ax, bx             ; + col
+        ; The sum is a cell number until this shift. For example, row 1 column 0 begins at
+        ; byte 160.
         shl  ax, 1              ; * 2 bytes per cell
         mov  di, ax
         pop  ax
