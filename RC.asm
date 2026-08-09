@@ -286,6 +286,8 @@ NCELLS  equ CELLN
 
 ; indices of the two entrances and the four switch cells
 entr_cell:  db IDX(e1_h), IDX(e2_h)
+; Only switch 1 reaches A. Clearing bit zero prevents a train from starting below it with an
+; impossible destination.
 entr_mask:  db 0x0F, 0x0E       ; reachable stations (bit0=A..bit3=D)
 swcell:     db IDX(sw1c), IDX(sw2c), IDX(sw3c), IDX(sw4c)
 
