@@ -278,6 +278,8 @@ sw2c:   SWC 14,13, 2, IDX(dd_v), IDX(u_v)
 dd_v:   RUN 14,14, 0, 1,  2, G_V,  ATTR_TRK, IDX(dd_c)
 dd_c:   RUN 14,16, 0, 0,  1, G_UR, ATTR_TRK, IDX(dd_h)
 dd_h:   RUN 15,16, 1, 0, 45, G_H,  ATTR_TRK, IDX(st_d2)
+; This lower terminus and st_d1 share a destination letter, so both routes satisfy a train
+; bound for D.
 st_d2:  STN 60,16, 'D', ATTR_D
 u_v:    RUN 14,12, 0,-1,  2, G_V,  ATTR_TRK, IDX(jn)
 celltab_end:
