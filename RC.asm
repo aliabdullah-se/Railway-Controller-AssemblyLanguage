@@ -253,7 +253,7 @@ a_v:    RUN 14, 6, 0,-1,  2, G_V,  ATTR_TRK, IDX(a_c)
 a_c:    RUN 14, 4, 0, 0,  1, G_DR, ATTR_TRK, IDX(a_h)
 a_h:    RUN 15, 4, 1, 0, 45, G_H,  ATTR_TRK, IDX(st_a)
 st_a:   STN 60, 4, 'A', ATTR_A
-; ---- from switch 1 down to the junction ----
+; The upper entrance descends to jn here. The lower entrance joins that same cell through u_v.
 j_v1:   RUN 14, 8, 0, 1,  2, G_V,  ATTR_TRK, IDX(jn)
 jn:     RUN 14,10, 0, 0,  1, G_TEE,ATTR_TRK, IDX(sh1)
 ; ---- shared track, switch 3, switch 4 ----
