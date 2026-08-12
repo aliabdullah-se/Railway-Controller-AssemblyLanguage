@@ -221,6 +221,8 @@ e_keys:         db 'R = Replay    M = Menu    ESC = Exit',0
 %define IDX(l) (((l) - celltab) / 8)
 
 %macro CELLDEF 7                ; col,row,glyph,type,next0,next1,attr
+        ; The final padding byte keeps every record eight bytes wide. Both IDX and get_cell
+        ; rely on that stride.
         db %1, %2, %3, %4, %5, %6, %7, 0
         %assign CELLN CELLN+1
 %endmacro
