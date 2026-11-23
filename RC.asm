@@ -1243,6 +1243,8 @@ get_time:
         xor  dx, dx
         mov  cx, 60
         div  cx                         ; AX = minutes, DX = seconds
+        ; Only the minute field saturates. Beyond 99 minutes DX still holds
+        ; the remainder from division by 60, so the seconds continue cycling.
         cmp  ax, 99
         jbe  .ok
         mov  ax, 99
