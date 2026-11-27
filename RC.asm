@@ -1219,6 +1219,8 @@ check_state:
         cmp  al, [speedat]
         jb   .nos
         call apply_speedup              ; one time only
+; Several trains can arrive in one update. If both limits are reached
+; on that tick, the mistake check selects the loss before the win test.
 .nos:   mov  al, [mistakes]
         cmp  al, MAXMIST
         jb   .nl
