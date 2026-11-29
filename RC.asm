@@ -1069,6 +1069,8 @@ move_trains:
         call next_cell                  ; AL = wanted cell
         xor  ah, ah
         mov  si, ax
+        ; An occupied target stays unavailable even if its train will leave
+        ; this tick. Claims resolve ties only for cells that began empty.
         cmp  byte [occ+si], 0
         jne  .p1n                       ; occupied at start of update
         cmp  byte [claim+si], 0
