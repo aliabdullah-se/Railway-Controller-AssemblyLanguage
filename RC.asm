@@ -984,6 +984,8 @@ spawn_train:
         mov  si, dx
         cmp  byte [occ+si], 0
         je   .free
+        ; BL is already restricted to zero or one. Flipping its low bit picks
+        ; the only other entrance without consuming another random value.
         xor  bl, 1                      ; occupied: try the other entrance
         mov  dl, [entr_cell+bx]
         xor  dh, dh
