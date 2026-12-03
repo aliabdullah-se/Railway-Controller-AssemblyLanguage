@@ -444,6 +444,8 @@ print_dec2:
         push dx
         mov  bl, 10
         div  bl                 ; AL = tens, AH = ones
+        ; The remainder in AH is still needed after printing the tens digit.
+        ; Save it before AH takes the character attribute for putc.
         mov  bh, ah
         add  al, '0'
         mov  ah, [pattr]
