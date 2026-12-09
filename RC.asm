@@ -760,6 +760,7 @@ draw_track:
 
 ; ---- draw_branches : for each switch, light the chosen route ----
 ;      selected first cell = bright green, other = dark grey
+; Each switch highlights its selected outgoing cell and dims the alternative.
 draw_branches:
         push ax
         push bx
