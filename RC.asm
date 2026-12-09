@@ -464,6 +464,7 @@ print_dec2:
 ; ============================================================
 
 ; ---- seed_rand : seed from the BIOS tick count (INT 1Ah) ----
+; BIOS clock ticks provide a changing seed for a new session.
 seed_rand:
         push ax
         push cx
