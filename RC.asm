@@ -627,6 +627,7 @@ kb_get:
         pop  bx
         ret
 
+; Clear pending keys when switching screens or starting a fresh game.
 kb_flush:
         push ax
         cli
