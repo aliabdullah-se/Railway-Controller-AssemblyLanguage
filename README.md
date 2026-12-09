@@ -16,12 +16,19 @@
 
 ## 🖥️ Visual Showcase
 
-> **Note:** Capture screenshots/recordings directly in DOSBox using `Ctrl + F5` (PNG) or `Ctrl + Alt + F5` (AVI/GIF) and place them inside the `assets/` directory.
-
 | Main Menu (VGA Mode 13h) | Live Railyard Dispatch |
 | :---: | :---: |
 | ![Title Screen](assets/title_screen.png) | ![Gameplay Demo](assets/gameplay_demo.gif) |
 
+<details>
+<summary><b>🔄 Before vs. After: Text Mode Prototype → VGA Mode 13h Overhaul</b></summary>
+<br>
+
+| Original Semester Build (80×25 Text Mode) | Upgraded Build (320×200 VGA Mode 13h) |
+| :---: | :---: |
+| ![Original Prototype](assets/before_prototype.png) | ![Upgraded Gameplay](assets/after_gameplay.png) |
+
+</details>
 ---
 
 ## 📖 Overview
