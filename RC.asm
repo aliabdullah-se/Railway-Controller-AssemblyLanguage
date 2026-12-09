@@ -640,6 +640,7 @@ kb_flush:
 ; ---- kb_game : handle queued keys while playing ----
 ;  Single player : 1,2,3,4 -> switches 1..4
 ;  Co-op         : P1 = 1,2 -> switches 1,2     P2 = J,K -> switches 3,4
+; Gameplay maps accepted keys to the existing switch state bytes.
 kb_game:
         push ax
         push bx
