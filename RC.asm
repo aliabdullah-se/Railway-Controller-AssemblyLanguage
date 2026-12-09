@@ -499,6 +499,7 @@ rand:
 ;  write offset+segment into the IVT at  n*4  with interrupts off.
 ; ============================================================
 
+; Save the existing vector before installing the game timer handler.
 hook_timer:
         push ax
         push es
