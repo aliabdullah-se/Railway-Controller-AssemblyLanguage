@@ -365,6 +365,7 @@ puts:
         ret
 
 ; ---- fill_rect : AX = char/attr, DL/DH = top-left, CL = width, CH = height ----
+; Rectangle dimensions are supplied in character cells, not pixel coordinates.
 fill_rect:
         push bx
         push cx
