@@ -348,6 +348,7 @@ putc:
         ret
 
 ; ---- puts : SI = zero-terminated string, AH = attr, DL/DH = start ----
+; Strings share putc so positioning and colour handling stay consistent.
 puts:
         push ax
         push dx
