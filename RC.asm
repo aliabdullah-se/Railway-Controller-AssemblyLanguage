@@ -297,6 +297,7 @@ swcell:     db IDX(sw1c), IDX(sw2c), IDX(sw3c), IDX(sw4c)
 ; ============================================================
 
 ; ---- BIOS helpers (INT 10h) ----
+; Mode selection centralizes the BIOS setup used before any screen is drawn.
 set_mode3:                      ; 80x25 colour text, clears screen
         mov  ax, 0x0003
         int  0x10
