@@ -611,6 +611,7 @@ kb_isr:
         iret
 
 ; ---- kb_get : AL = next scan code from the queue, 0 if none ----
+; The consumer returns one queued scan code, or zero when the queue is empty.
 kb_get:
         push bx
         mov  bx, [khead]
