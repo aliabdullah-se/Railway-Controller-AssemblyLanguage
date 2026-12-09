@@ -582,6 +582,7 @@ unhook_keyboard:
 ;  A key that is already held (typematic repeat) is ignored, so
 ;  holding a key flips a switch only once.  New presses go into
 ;  a 16-byte circular queue.
+; Scan-code make and break events feed the small keyboard queue.
 kb_isr:
         push ax
         push bx
