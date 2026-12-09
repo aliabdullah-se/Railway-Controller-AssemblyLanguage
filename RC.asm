@@ -312,6 +312,7 @@ hide_cursor:
         ret
 
 ; ---- clear_screen : fill all 2000 cells with a black-on-grey space ----
+; Clearing covers every character cell so stale screen content cannot remain.
 clear_screen:
         push ax
         push cx
