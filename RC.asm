@@ -700,6 +700,7 @@ get_cell:
 
 ; ---- next_cell : AL = cell index -> AL = cell a train moves to next ----
 ;      A switch cell looks at the CURRENT switch state to pick next0/next1.
+; Plain cells follow next0; switch cells select a branch from their current state.
 next_cell:
         push bx
         push si
