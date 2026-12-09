@@ -534,6 +534,7 @@ unhook_timer:
 
 ; ---- the ISR: count the tick, then chain to the BIOS handler ----
 ;      (the BIOS handler keeps the DOS clock correct and sends the EOI)
+; This handler counts ticks and then chains to the original BIOS routine.
 timer_isr:
         inc  word [cs:ticks]
         jmp  far [cs:old8]
