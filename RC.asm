@@ -329,6 +329,7 @@ clear_screen:
 
 ; ---- putc : AL = char, AH = attr, DL = col, DH = row ----
 ;      offset = (row*80 + col) * 2   (all registers preserved)
+; The primitive screen writer accepts one character, colour attribute and grid coordinate.
 putc:
         push bx
         push di
