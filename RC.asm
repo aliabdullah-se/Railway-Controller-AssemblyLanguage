@@ -480,6 +480,7 @@ seed_rand:
         ret
 
 ; ---- rand : returns AL = pseudo-random byte (high byte of the seed) ----
+; The generator keeps only the low 16 bits of each linear-congruential step.
 rand:
         push dx
         mov  ax, [seed]
