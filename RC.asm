@@ -387,6 +387,7 @@ fill_rect:
         ret
 
 ; ---- draw_frame : double-line box.  AH = attr, DL/DH = top-left, CL = w, CH = h ----
+; Frame edges are drawn from the supplied origin and width/height.
 draw_frame:
         push ax
         push dx
