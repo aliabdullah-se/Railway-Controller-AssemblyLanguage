@@ -688,6 +688,7 @@ kb_game:
 
 ; ---- get_cell : AL = cell index  ->  SI = address of its record ----
 ;      address = celltab + index*8   (clobbers AX)
+; Track records are fixed at eight bytes, so the index scales by three shifts.
 get_cell:
         xor  ah, ah
         mov  si, ax
