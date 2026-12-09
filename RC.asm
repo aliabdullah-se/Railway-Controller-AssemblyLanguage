@@ -544,6 +544,7 @@ timer_isr:
 ;  keyboard.asm  -  INT 9 hook, key queue, in-game key handling
 ; ============================================================
 
+; Preserve the BIOS keyboard vector so it can be restored on exit.
 hook_keyboard:
         push ax
         push es
