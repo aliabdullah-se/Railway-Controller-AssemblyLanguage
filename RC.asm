@@ -742,6 +742,7 @@ draw_cell:
         ret
 
 ; ---- draw_track : redraw every cell ----
+; The fixed map table is redrawn in index order from cell zero.
 draw_track:
         push ax
         push bx
