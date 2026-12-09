@@ -722,6 +722,7 @@ next_cell:
         ret
 
 ; ---- draw_cell : AL = index, BH = attr override (0 = use cell's own) ----
+; A zero override uses the cell table colour; a nonzero value highlights a branch.
 draw_cell:
         push ax
         push dx
