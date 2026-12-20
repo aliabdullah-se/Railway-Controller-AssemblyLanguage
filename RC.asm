@@ -2,8 +2,8 @@
 ;  SWITCHYARD  -  COAL project, BSSE 3B, Fall 2026
 ;  Intel 8086, real mode, DOS .COM program, NASM syntax
 ;
-;  Build :  nasm -f bin main.asm -o switchyard.com
-;  Run   :  switchyard.com        (DOSBox)
+;  Build: nasm -f bin RC.asm -o SWITCH.COM
+;  Run: SWITCH.COM from a DOSBox-mounted checkout.
 ; ============================================================
 
 [bits 16]
