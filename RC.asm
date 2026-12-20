@@ -970,6 +970,7 @@ spawn_train:
         cmp  al, [spawn_delay]
         jae  $+5                        ; (long jump: jb .out is out of short range)
         jmp  .out
+        ; Keep the accumulated spawn count when an entrance or train slot is unavailable.
         call rand
         and  al, 1
         mov  bl, al                     ; random entrance 0/1
@@ -999,6 +1000,7 @@ spawn_train:
         mov  ax, di
         inc  al
         mov  [occ+si], al               ; mark the entrance cell occupied
+        ; Only choose station letters in the entrance's reachability mask.
         mov  dh, [entr_mask+bx]         ; stations reachable from here
 .pick:  call rand
         and  al, 3
