@@ -1626,6 +1626,8 @@ run_game:
         jne  .tick
         hlt                             ; sleep until the next interrupt
         jmp  .loop
+
+        ; Consume one pending tick at a time so updates can catch up in order.
 .tick:  inc  word [lasttick]
         call game_update
         call draw_dynamic
@@ -1653,6 +1655,8 @@ play:   call run_game
         cmp  byte [gstate], GS_ABORT    ; ESC during play -> menu
         jne  .res
         jmp  main_menu
+
+        ; The result screen returns an action code for replay, menu, or exit.
 .res:   call end_screen
         or   al, al
         jz   play                       ; replay, same mode
