@@ -1074,7 +1074,9 @@ move_trains:
         mov  byte [t_mov+bx], 1
 .p1n:   inc  bl
         loop .p1
+        ; Rotate the scan order to vary which train gets first claim.
         inc  byte [rot]
+
         ; ---- phase 2 ----
         xor  bx, bx
 .p2:    cmp  byte [t_act+bx], 0
@@ -1092,6 +1094,7 @@ move_trains:
         mov  dl, [si+3]                 ; type of the new cell
         cmp  dl, 'A'
         jb   .occupy                    ; ordinary cell or switch
+        ; Arrival frees the slot immediately. Station cells are not kept occupied.
         mov  byte [t_act+bx], 0         ; station: train is removed
         cmp  dl, [t_dest+bx]
         jne  .wrong
