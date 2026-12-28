@@ -712,6 +712,8 @@ next_cell:
         ja   .norm
         xor  ah, ah
         mov  bx, ax                     ; type 1..4
+        ; Switch types count from one but sw starts at zero. The selected
+        ; state then acts as a byte offset into the pair of outgoing links.
         mov  bl, [sw+bx-1]              ; state of that switch
         xor  bh, bh
         mov  al, [si+4+bx]              ; next0 or next1
