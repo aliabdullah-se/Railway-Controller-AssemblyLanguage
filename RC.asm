@@ -1135,6 +1135,8 @@ apply_speedup:
         inc  bx
         cmp  bx, MAXT
         jb   .l
+        ; The loop adjusted individual slots. Updating the spawn template
+        ; keeps later arrivals on the faster schedule as slots are reused.
         mov  al, [interval]             ; trains spawned later
         shr  al, 1
         jnz  .ok2
