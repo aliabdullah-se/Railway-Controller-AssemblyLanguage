@@ -597,6 +597,8 @@ kb_isr:
 .press: cmp  byte [cs:kdown+bx], 0
         jne  .eoi                       ; repeat while held: ignore
         mov  byte [cs:kdown+bx], 1
+        ; The masked tail wraps every 16 positions. One slot stays reserved
+        ; so equal indices mean empty, giving 15 readable key events at most.
         mov  bx, [cs:ktail]
         mov  [cs:kbuf+bx], al
         inc  bx
