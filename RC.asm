@@ -1562,6 +1562,8 @@ reset_game:
         push cx
         push di
         push es
+        ; STOSB always writes through ES. Point it at the program segment
+        ; for this clear even if the caller was drawing into video memory.
         push cs
         pop  es
         mov  di, rt_start               ; zero trains, switches, occupancy
