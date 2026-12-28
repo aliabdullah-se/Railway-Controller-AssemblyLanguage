@@ -1624,6 +1624,8 @@ run_game:
         mov  ax, [ticks]
         cmp  ax, [lasttick]
         jne  .tick
+        ; A keyboard interrupt can wake HLT between timer ticks. Return to
+        ; input polling before deciding whether another simulation step is due.
         hlt                             ; sleep until the next interrupt
         jmp  .loop
 
