@@ -32,6 +32,19 @@ The repository also includes a checked-in `RC.COM`. Build from `RC.asm` to run t
 
 A correct delivery adds a point. Five mistakes end the run. Solo mode needs ten deliveries to win, and co-op needs twenty. Trains speed up once per run as deliveries accumulate.
 
+## Dispatch reference
+
+Read the train letter first. For a shared route, set the downstream exit before the train reaches it.
+
+| Switch | First position | Alternate position |
+| --- | --- | --- |
+| 1 | Direct to A | Shared track |
+| 2 | Direct to D | Shared track |
+| 3 | Exit to B | Continue toward switch 4 |
+| 4 | Station C | Station D |
+
+The speed change comes at **6 of 10** correct deliveries in solo mode and **12 of 20** in co-op. In co-op, call out the destination when sending a train onto the shared track so the other player can prepare the exit.
+
 ## How the source is organized
 
 - **Display.** The program writes character and attribute cells to DOS text-mode video memory. The track grid and destination labels come from tables in `RC.asm`.
