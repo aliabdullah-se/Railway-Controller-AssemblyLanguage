@@ -1,0 +1,42 @@
+# Local executables and desktop files
+*.[eE][xX][eE]
+Thumbs.db
+[Dd]esktop.ini
+.DS_Store
+*.lnk
+
+# Editor state and temporary files
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+.idea/workspace.xml
+.vs/
+*.suo
+*.user
+
+# Local builds and compiler output
+/build/
+*.o
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.gch
+*.pch
+*.dmp
+*.dll
+*.a
+*.lib
+*.exp
+*.sln.docstates
+tempCodeRunnerFile.cpp
+
+# DOS binaries, listings and debugger output
+*.[cC][oO][mM]
+*.[lL][sS][tT]
+*.[aA][fF][dD]
+
+# Project-specific local output
+/Railway-Controller-AssemblyLanguage.txt
