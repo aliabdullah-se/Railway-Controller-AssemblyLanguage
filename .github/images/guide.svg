@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="142" viewBox="0 0 1000 142" role="img" aria-labelledby="title">
+<title id="title">Read the train · Destination A to D  /  Set the route · Four switches  /  Deliver · Solo 10  /  Co-op 20</title>
+<rect width="1000" height="142" rx="16" fill="#181d33"/>
+<path d="M32 1H968" stroke="#ffd065" stroke-width="2" opacity=".7"/>
+<g transform="translate(34 0)">
+<rect y="41" width="60" height="60" rx="17" fill="#ffd065" opacity=".1"/>
+<path transform="translate(12 53) scale(1.5)" d="M5 3H19V17H5ZM5 10H19M8 14H9M15 14H16M9 17L5 22M15 17L19 22M7 20H17" fill="none" stroke="#ffd065" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="79" y="65" font-size="23" font-weight="700" fill="#f6faff">Read the train</text>
+<text x="79" y="93" font-size="18" fill="#bbcfdf">Destination A to D</text></g>
+<path d="M287 71H304M297 64L304 71L297 78" fill="none" stroke="#ffd065" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(362 0)">
+<rect y="41" width="60" height="60" rx="17" fill="#ffd065" opacity=".1"/>
+<path transform="translate(12 53) scale(1.5)" d="M6 21V16Q6 12 12 12Q18 12 18 8V3M6 15V3M3 6L6 3L9 6M15 6L18 3L21 6" fill="none" stroke="#ffd065" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="79" y="65" font-size="23" font-weight="700" fill="#f6faff">Set the route</text>
+<text x="79" y="93" font-size="18" fill="#bbcfdf">Four switches</text></g>
+<path d="M287 71H304M297 64L304 71L297 78" fill="none" stroke="#ffd065" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(690 0)">
+<rect y="41" width="60" height="60" rx="17" fill="#ffd065" opacity=".1"/>
+<path transform="translate(12 53) scale(1.5)" d="M5 22V3C10 0 15 7 21 3V14C15 18 10 11 5 14" fill="none" stroke="#ffd065" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="79" y="65" font-size="23" font-weight="700" fill="#f6faff">Deliver</text>
+<text x="79" y="93" font-size="18" fill="#bbcfdf">Solo 10  /  Co-op 20</text></g>
+</g>
+</svg>
