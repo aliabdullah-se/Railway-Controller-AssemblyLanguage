@@ -6,6 +6,14 @@ Switchyard is a railway dispatch game written in 16-bit x86 assembly for DOS. Ro
 
 [**Download the DOS build**](https://github.com/aliabdullah-se/Railway-Controller-AssemblyLanguage/releases/tag/v1.0.0)
 
+## Screenshots
+
+<img src=".github/images/gameplay.png" alt="Solo run in DOSBox. Lettered trains move along the track between two entries and stations A to D, with switch states listed on the right." width="640">
+
+Each train shows its destination letter. The panel on the right lists where every switch currently points.
+
+<img src=".github/images/menu.png" alt="Switchyard main menu with single player, two-player co-op and exit options" width="640">
+
 ## Build and run
 
 Use NASM to assemble [`RC.asm`](RC.asm) and DOSBox to run the resulting DOS program. From the repository root, assemble a fresh executable named `SWITCH.COM`.
