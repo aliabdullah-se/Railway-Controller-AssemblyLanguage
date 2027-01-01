@@ -240,6 +240,8 @@ e_keys:         db 'R = Replay    M = Menu    ESC = Exit',0
 %endmacro
 
 %macro SWC 5                    ; col,row,number,next0,next1
+        ; The visible switch digit is ASCII, while its routing type stays numeric for
+        ; indexing.
         CELLDEF %1, %2, '0'+%3, %3, %4, %5, ATTR_SW
 %endmacro
 
