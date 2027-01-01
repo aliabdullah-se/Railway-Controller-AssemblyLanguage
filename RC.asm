@@ -230,6 +230,8 @@ e_keys:         db 'R = Replay    M = Menu    ESC = Exit',0
 %macro RUN 8                    ; col,row,dx,dy,count,glyph,attr,nextAfterLast
         %assign _i 0
         %rep %5
+          ; The final rail in a run uses the caller's destination. Earlier cells can link by
+          ; adjacent table index.
           %if _i == %5 - 1
                 CELLDEF %1+_i*%3, %2+_i*%4, %6, 0, %8, 0xFF, %7
           %else
