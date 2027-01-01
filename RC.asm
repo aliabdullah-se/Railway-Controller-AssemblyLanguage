@@ -244,6 +244,8 @@ e_keys:         db 'R = Replay    M = Menu    ESC = Exit',0
 %endmacro
 
 %macro STN 4                    ; col,row,letter,attr
+        ; A station uses its letter for both display and arrival checks. Neither outgoing link
+        ; is traversed.
         CELLDEF %1, %2, %3, %3, 0xFF, 0xFF, %4
 %endmacro
 
